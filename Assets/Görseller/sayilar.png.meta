@@ -1,0 +1,2054 @@
+fileFormatVersion: 2
+guid: 571768255baab754881157aac0c5641e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4723433436992849046
+    second: sayilar_0
+  - first:
+      213: 3814902003198438092
+    second: sayilar_1
+  - first:
+      213: 1681580449575480052
+    second: sayilar_2
+  - first:
+      213: -2888353492036791330
+    second: sayilar_3
+  - first:
+      213: -8279327889640369436
+    second: sayilar_4
+  - first:
+      213: 1530477828815422537
+    second: sayilar_5
+  - first:
+      213: 418856452594994234
+    second: sayilar_6
+  - first:
+      213: 3613078388294256787
+    second: sayilar_7
+  - first:
+      213: -5476187863900210388
+    second: sayilar_8
+  - first:
+      213: 1235821545304774776
+    second: sayilar_9
+  - first:
+      213: -2040542499379175266
+    second: sayilar_10
+  - first:
+      213: -8757392444537485913
+    second: sayilar_11
+  - first:
+      213: -8676301929781406804
+    second: sayilar_12
+  - first:
+      213: 3364851109518407070
+    second: sayilar_13
+  - first:
+      213: -826791293808285966
+    second: sayilar_14
+  - first:
+      213: 3535115783464746602
+    second: sayilar_15
+  - first:
+      213: 8096839341045725809
+    second: sayilar_16
+  - first:
+      213: 6574316044924500208
+    second: sayilar_17
+  - first:
+      213: -6195233732082715371
+    second: sayilar_18
+  - first:
+      213: 6745941082462482639
+    second: sayilar_19
+  - first:
+      213: -2453947384336694020
+    second: sayilar_20
+  - first:
+      213: 4046833872089737000
+    second: sayilar_21
+  - first:
+      213: 4109634456398107605
+    second: sayilar_22
+  - first:
+      213: -6115592125314223361
+    second: sayilar_23
+  - first:
+      213: 2403272644708375052
+    second: sayilar_24
+  - first:
+      213: -8611233265943420980
+    second: sayilar_25
+  - first:
+      213: 4017508093387618598
+    second: sayilar_26
+  - first:
+      213: -3402300474438387730
+    second: sayilar_27
+  - first:
+      213: -3527292006501400663
+    second: sayilar_28
+  - first:
+      213: -6881350823195300122
+    second: sayilar_29
+  - first:
+      213: 4843985739808641600
+    second: sayilar_30
+  - first:
+      213: 6297356099410900395
+    second: sayilar_31
+  - first:
+      213: -2188933576226457223
+    second: sayilar_32
+  - first:
+      213: -6780868659401247622
+    second: sayilar_33
+  - first:
+      213: 3138593540858253494
+    second: sayilar_34
+  - first:
+      213: -6979467171463332739
+    second: sayilar_35
+  - first:
+      213: 7696771724625391927
+    second: sayilar_36
+  - first:
+      213: 7686377738183600233
+    second: sayilar_37
+  - first:
+      213: -6044053993245643264
+    second: sayilar_38
+  - first:
+      213: -6876926680367228292
+    second: sayilar_39
+  - first:
+      213: -2171653757745227336
+    second: sayilar_40
+  - first:
+      213: -8400269149229093474
+    second: sayilar_41
+  - first:
+      213: -1016180597428245958
+    second: sayilar_42
+  - first:
+      213: 2234543503302034720
+    second: sayilar_43
+  - first:
+      213: 1601435069008067436
+    second: sayilar_44
+  - first:
+      213: -5070209417670810758
+    second: sayilar_45
+  - first:
+      213: -4023763499905959938
+    second: sayilar_46
+  - first:
+      213: -6742055920854286131
+    second: sayilar_47
+  - first:
+      213: -8412507526061899009
+    second: sayilar_48
+  - first:
+      213: -6193565355013168507
+    second: sayilar_49
+  - first:
+      213: -7281670871919368320
+    second: sayilar_50
+  - first:
+      213: 8093048077989869573
+    second: sayilar_51
+  - first:
+      213: 9031180690823977506
+    second: sayilar_52
+  - first:
+      213: -2257990887898296164
+    second: sayilar_53
+  - first:
+      213: 160777797802911728
+    second: sayilar_54
+  - first:
+      213: -3376315006667297193
+    second: sayilar_55
+  - first:
+      213: 4167522882020961751
+    second: sayilar_56
+  - first:
+      213: -6696311862571471630
+    second: sayilar_57
+  - first:
+      213: 5774326322454441440
+    second: sayilar_58
+  - first:
+      213: -6189695104443374886
+    second: sayilar_59
+  - first:
+      213: 5292287034455875421
+    second: sayilar_60
+  - first:
+      213: -5075677636019448805
+    second: sayilar_61
+  - first:
+      213: 8381421517261092467
+    second: sayilar_62
+  - first:
+      213: -6689568242809266468
+    second: sayilar_63
+  - first:
+      213: 565266497808027596
+    second: sayilar_64
+  - first:
+      213: 137807195325377981
+    second: sayilar_65
+  - first:
+      213: 5436514491494860932
+    second: sayilar_66
+  - first:
+      213: -8798678926282349981
+    second: sayilar_67
+  - first:
+      213: 5083092834438334686
+    second: sayilar_68
+  - first:
+      213: 5830426772622579449
+    second: sayilar_69
+  - first:
+      213: -5150508625144169290
+    second: sayilar_70
+  - first:
+      213: 1823889846116871020
+    second: sayilar_71
+  - first:
+      213: 2720202472424672523
+    second: sayilar_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 74
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sayilar_0
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 564
+        width: 262
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 10}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bb6db905ef27eb0800000000000000
+      internalID: -4723433436992849046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1006
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaa191e82141f430800000000000000
+      internalID: 3814902003198438092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 998
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa203e628c265710800000000000000
+      internalID: 1681580449575480052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_3
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 886
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed353695dc18ae7d0800000000000000
+      internalID: -2888353492036791330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_4
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 870
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2500f662be91d80800000000000000
+      internalID: -8279327889640369436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 862
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944872bf9795d3510800000000000000
+      internalID: 1530477828815422537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 562
+        width: 275
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 113, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c0ec479b310d500800000000000000
+      internalID: 418856452594994234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_7
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 867
+        width: 246
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 246, w: 4}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3988be7b6ab342230800000000000000
+      internalID: 3613078388294256787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_8
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 562
+        width: 259
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b3ce0e62ca004b0800000000000000
+      internalID: -5476187863900210388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_9
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 561
+        width: 268
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8785aa5d525862110800000000000000
+      internalID: 1235821545304774776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_10
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 562
+        width: 232
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90aa6778698ea3e0800000000000000
+      internalID: -2040542499379175266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_11
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 762
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a547a868fd777680800000000000000
+      internalID: -8757392444537485913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_12
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 717
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3d7572d55979780800000000000000
+      internalID: -8676301929781406804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_13
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 713
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e957ce0a14a52be20800000000000000
+      internalID: 3364851109518407070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_14
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 587
+        width: 85
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6eb25e2b5a684f0800000000000000
+      internalID: -826791293808285966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_15
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 548
+        width: 67
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6efa4143114f0130800000000000000
+      internalID: 3535115783464746602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_16
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 534
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a30765b70cd5070800000000000000
+      internalID: 8096839341045725809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_17
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 526
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f830e25c99ac3b50800000000000000
+      internalID: 6574316044924500208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 1536
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51531b29ebb160aa0800000000000000
+      internalID: -6195233732082715371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_19
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 182
+        width: 272
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 113, y: 76, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0f3e74ca56e9d50800000000000000
+      internalID: 6745941082462482639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 462
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4cc130bd3d1fdd0800000000000000
+      internalID: -2453947384336694020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_21
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 183
+        width: 262
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 81, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8276de237fd392830800000000000000
+      internalID: 4046833872089737000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_22
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 184
+        width: 236
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3905aa3ca580930800000000000000
+      internalID: 4109634456398107605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_23
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 493
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff238732d5d012ba0800000000000000
+      internalID: -6115592125314223361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_24
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 184
+        width: 272
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 85, z: 51, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a914ebcb32a5120800000000000000
+      internalID: 2403272644708375052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_25
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 170
+        width: 277
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 13, z: 0, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf5a6908f0ce7880800000000000000
+      internalID: -8611233265943420980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_26
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 203
+        width: 66
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62930a4435e01c730800000000000000
+      internalID: 4017508093387618598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 134
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7f4f1aeb998c0d0800000000000000
+      internalID: -3402300474438387730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_28
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 142
+        width: 59
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afb865cb9a8c0fc0800000000000000
+      internalID: -3527292006501400663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_29
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 75
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee2a90a2e78080a0800000000000000
+      internalID: -6881350823195300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_30
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 84
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0421a56ad5b493340800000000000000
+      internalID: 4843985739808641600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_31
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5b681f104b46750800000000000000
+      internalID: 6297356099410900395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_32
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 80
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979b81882885f91e0800000000000000
+      internalID: -2188933576226457223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_33
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 75
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a743fcf71e385e1a0800000000000000
+      internalID: -6780868659401247622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_34
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0113942368e8b20800000000000000
+      internalID: 3138593540858253494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_35
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 77
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c7d6b1693f32f90800000000000000
+      internalID: -6979467171463332739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_36
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 83
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7313193ba1d60da60800000000000000
+      internalID: 7696771724625391927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_37
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 83
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96867e524df7baa60800000000000000
+      internalID: 7686377738183600233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_38
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 99
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00eef497ae43f1ca0800000000000000
+      internalID: -6044053993245643264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_39
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 74
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a1e46ae9f3090a0800000000000000
+      internalID: -6876926680367228292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_40
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 76
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9147ac96cbcd1e0800000000000000
+      internalID: -2171653757745227336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_41
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 76
+        width: 39
+        height: 37
+      alignment: 9
+      pivot: {x: 0.37062895, y: 0.53409165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9de68e17bf3c6b80800000000000000
+      internalID: -8400269149229093474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_42
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 72
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a25ae612dc5e1f0800000000000000
+      internalID: -1016180597428245958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_43
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 80
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02589752a71b20f10800000000000000
+      internalID: 2234543503302034720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_44
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 99
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b3413e5b0793610800000000000000
+      internalID: 1601435069008067436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_45
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 97
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7324e2d56ff2a9b0800000000000000
+      internalID: -5070209417670810758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_46
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 77
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef73ce76a68b828c0800000000000000
+      internalID: -4023763499905959938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_47
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 85
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc049a56cd76f62a0800000000000000
+      internalID: -6742055920854286131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_48
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2c7c6f9f4c04b80800000000000000
+      internalID: -8412507526061899009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_49
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 81
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5822641ef190c0aa0800000000000000
+      internalID: -6193565355013168507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_50
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 103
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087efe30cee42fa90800000000000000
+      internalID: -7281670871919368320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_51
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 72
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5087ebe1958405070800000000000000
+      internalID: 8093048077989869573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_52
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 82
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a1ee23df2355d70800000000000000
+      internalID: 9031180690823977506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_53
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 103
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90d0c430410aa0e0800000000000000
+      internalID: -2257990887898296164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_54
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 79
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7efc52e823b3200800000000000000
+      internalID: 160777797802911728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_55
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 95
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e66c1d36be421d0800000000000000
+      internalID: -3376315006667297193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_56
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddeb201bf306d930800000000000000
+      internalID: 4167522882020961751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_57
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 81
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc613ee6dbe113a0800000000000000
+      internalID: -6696311862571471630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_58
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 93
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eda5135237822050800000000000000
+      internalID: 5774326322454441440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_59
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2adafc819c91aa0800000000000000
+      internalID: -6189695104443374886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_60
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 99
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fd522a40bf17940800000000000000
+      internalID: 5292287034455875421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_61
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 77
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b149aa605129f89b0800000000000000
+      internalID: -5075677636019448805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376b929967ac05470800000000000000
+      internalID: 8381421517261092467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_63
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 87
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde9e924021e923a0800000000000000
+      internalID: -6689568242809266468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_64
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 88
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfc64582ea38d700800000000000000
+      internalID: 565266497808027596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_65
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 88
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdacdcf9e699e100800000000000000
+      internalID: 137807195325377981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_66
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 91
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48880d94021627b40800000000000000
+      internalID: 5436514491494860932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_67
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 88
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362a93a4220d4e580800000000000000
+      internalID: -8798678926282349981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_68
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 79
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8c7056006ca8640800000000000000
+      internalID: 5083092834438334686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_69
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6981f3246d9e050800000000000000
+      internalID: 5830426772622579449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_70
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc32b9a1b7b588b0800000000000000
+      internalID: -5150508625144169290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_71
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 13
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bec33d622cf4910800000000000000
+      internalID: 1823889846116871020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sayilar_72
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 22
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d03068cb910c520800000000000000
+      internalID: 2720202472424672523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a5994be6f0e3a9049bdbc079e95f9c42
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sayilar_0: -4723433436992849046
+      sayilar_1: 3814902003198438092
+      sayilar_10: -2040542499379175266
+      sayilar_11: -8757392444537485913
+      sayilar_12: -8676301929781406804
+      sayilar_13: 3364851109518407070
+      sayilar_14: -826791293808285966
+      sayilar_15: 3535115783464746602
+      sayilar_16: 8096839341045725809
+      sayilar_17: 6574316044924500208
+      sayilar_18: -6195233732082715371
+      sayilar_19: 6745941082462482639
+      sayilar_2: 1681580449575480052
+      sayilar_20: -2453947384336694020
+      sayilar_21: 4046833872089737000
+      sayilar_22: 4109634456398107605
+      sayilar_23: -6115592125314223361
+      sayilar_24: 2403272644708375052
+      sayilar_25: -8611233265943420980
+      sayilar_26: 4017508093387618598
+      sayilar_27: -3402300474438387730
+      sayilar_28: -3527292006501400663
+      sayilar_29: -6881350823195300122
+      sayilar_3: -2888353492036791330
+      sayilar_30: 4843985739808641600
+      sayilar_31: 6297356099410900395
+      sayilar_32: -2188933576226457223
+      sayilar_33: -6780868659401247622
+      sayilar_34: 3138593540858253494
+      sayilar_35: -6979467171463332739
+      sayilar_36: 7696771724625391927
+      sayilar_37: 7686377738183600233
+      sayilar_38: -6044053993245643264
+      sayilar_39: -6876926680367228292
+      sayilar_4: -8279327889640369436
+      sayilar_40: -2171653757745227336
+      sayilar_41: -8400269149229093474
+      sayilar_42: -1016180597428245958
+      sayilar_43: 2234543503302034720
+      sayilar_44: 1601435069008067436
+      sayilar_45: -5070209417670810758
+      sayilar_46: -4023763499905959938
+      sayilar_47: -6742055920854286131
+      sayilar_48: -8412507526061899009
+      sayilar_49: -6193565355013168507
+      sayilar_5: 1530477828815422537
+      sayilar_50: -7281670871919368320
+      sayilar_51: 8093048077989869573
+      sayilar_52: 9031180690823977506
+      sayilar_53: -2257990887898296164
+      sayilar_54: 160777797802911728
+      sayilar_55: -3376315006667297193
+      sayilar_56: 4167522882020961751
+      sayilar_57: -6696311862571471630
+      sayilar_58: 5774326322454441440
+      sayilar_59: -6189695104443374886
+      sayilar_6: 418856452594994234
+      sayilar_60: 5292287034455875421
+      sayilar_61: -5075677636019448805
+      sayilar_62: 8381421517261092467
+      sayilar_63: -6689568242809266468
+      sayilar_64: 565266497808027596
+      sayilar_65: 137807195325377981
+      sayilar_66: 5436514491494860932
+      sayilar_67: -8798678926282349981
+      sayilar_68: 5083092834438334686
+      sayilar_69: 5830426772622579449
+      sayilar_7: 3613078388294256787
+      sayilar_70: -5150508625144169290
+      sayilar_71: 1823889846116871020
+      sayilar_72: 2720202472424672523
+      sayilar_8: -5476187863900210388
+      sayilar_9: 1235821545304774776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
